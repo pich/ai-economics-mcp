@@ -3,6 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21760145.svg)](https://doi.org/10.5281/zenodo.21760145)
 
 [![npm](https://img.shields.io/npm/v/%40michalpiszczek%2Fai-economics-mcp?label=npm)](https://www.npmjs.com/package/@michalpiszczek/ai-economics-mcp) [![Glama score](https://glama.ai/mcp/servers/pich/ai-economics-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pich/ai-economics-mcp) [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pich-ai-economics-mcp-c396688d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pich-ai-economics-mcp-c396688d)
+
 
 **MCP server for AI economics.** Gives Claude, Cursor and any MCP client 12 calculators for
 the questions that decide AI budgets: what tokens cost, what queries burn, and whether agent
